@@ -11,5 +11,5 @@ This Streamlit app allows users to find out how many frost days (temperature bel
 
 ## How to run
 ```bash
-pip install -r requirements.txt
+pip install -r frost_app_requirements.txt
 streamlit run frost_app.py
